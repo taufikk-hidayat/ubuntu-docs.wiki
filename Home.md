@@ -8,3 +8,6 @@ Welcome to the ubuntu-docs wiki!
 ## Manajemen Paket
 - `sudo apt update` : Memperbarui indeks paket.
 - `sudo apt upgrade` : Memperbarui semua paket yang terinstal.
+
+# baterai
+- `upower -i $(upower -e | grep 'BAT')`: Memeriksa kesehatan baterai
