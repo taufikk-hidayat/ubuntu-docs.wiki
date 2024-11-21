@@ -12,5 +12,5 @@ Welcome to the ubuntu-docs wiki!
 # baterai
 - `upower -i $(upower -e | grep 'BAT')`: Memeriksa kesehatan baterai
 
-# menyegarkan GUI tanpa perlu restart seluruh sistem.
+# menyegarkan GUI tanpa perlu restart seluruh sistem
 - `sudo systemctl restart display-manager`
