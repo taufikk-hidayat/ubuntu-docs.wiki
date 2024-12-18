@@ -14,3 +14,6 @@ Welcome to the ubuntu-docs wiki!
 
 # menyegarkan GUI tanpa perlu restart seluruh sistem
 - `sudo systemctl restart display-manager`
+
+# melihat ip local
+- `ip a`
