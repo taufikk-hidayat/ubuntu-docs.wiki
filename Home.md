@@ -17,3 +17,6 @@ Welcome to the ubuntu-docs wiki!
 
 # melihat ip local
 - `ip a`
+
+# cek penyimpanan
+- `df -h /`
