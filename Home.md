@@ -37,6 +37,6 @@ which onlyoffice-desktopeditors
 which projectlibre
 which steam
 
-Uninstall Berdasarkan Package Managernya
+## Uninstall Berdasarkan Package Managernya
 
 
