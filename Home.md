@@ -37,4 +37,4 @@ which onlyoffice-desktopeditors
 which projectlibre
 which steam
 
-## 📍 Menemukan Lokasi Aplikasi
+**Uninstall Berdasarkan Package Manager**
