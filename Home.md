@@ -36,5 +36,5 @@ which obsidian
 which onlyoffice-desktopeditors
 which projectlibre
 which steam
-
+```
 ## 🔧 Uninstall Berdasarkan Jenis Instalasi
