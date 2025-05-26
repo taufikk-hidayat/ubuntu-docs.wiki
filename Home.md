@@ -39,6 +39,8 @@ which steam
 ```
 ## 🔧 Uninstall Berdasarkan Jenis Instalasi
 
+Gunakan dpkg -l untuk memastikan nama paket yang akan dihapus.
+
 ```
 dpkg -l | grep -i obsidian
 dpkg -l | grep -i projectlibre
