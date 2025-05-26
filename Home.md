@@ -39,6 +39,8 @@ which steam
 ```
 ## 🔧 Uninstall Berdasarkan Jenis Instalasi
 
+## 🟩 A. Menghapus Aplikasi dari APT / DPKG
+
 Gunakan dpkg -l untuk memastikan nama paket yang akan dihapus.
 
 ```
@@ -46,3 +48,10 @@ dpkg -l | grep -i obsidian
 dpkg -l | grep -i projectlibre
 ```
 ## 🗑️ Hapus Obsidian:
+```
+sudo apt remove --purge obsidian
+```
+## 🟦 B. Menghapus Aplikasi dari Snap
+```
+sudo snap remove onlyoffice-desktopeditors
+```
