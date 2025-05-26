@@ -37,7 +37,6 @@ which onlyoffice-desktopeditors
 which projectlibre
 which steam
 
-
-```Package Manager
+----
 
 
