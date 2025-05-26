@@ -21,8 +21,7 @@ Welcome to the ubuntu-docs wiki!
 # cek penyimpanan
 - `df -h /`
 
-# Uninstall App
-# 🧼 Uninstall Obsidian, OnlyOffice, ProjectLibre, dan Steam di Ubuntu
+# 🧼 Uninstall apps: Obsidian, OnlyOffice, ProjectLibre, dan Steam di Ubuntu
 
 Dokumentasi ini mencakup cara mencari lokasi dan menghapus aplikasi tertentu di Ubuntu: **Obsidian**, **OnlyOffice Desktop Editors**, **ProjectLibre**, dan **Steam**.
 
@@ -37,3 +36,5 @@ which obsidian
 which onlyoffice-desktopeditors
 which projectlibre
 which steam
+
+
