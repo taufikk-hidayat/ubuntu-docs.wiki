@@ -55,3 +55,8 @@ sudo apt remove --purge obsidian
 ```
 sudo snap remove onlyoffice-desktopeditors
 ```
+## 🧹 Pembersihan Tambahan (Opsional)
+```
+sudo apt autoremove
+sudo apt clean
+```
