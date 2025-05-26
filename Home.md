@@ -38,3 +38,8 @@ which projectlibre
 which steam
 ```
 ## 🔧 Uninstall Berdasarkan Jenis Instalasi
+
+```
+dpkg -l | grep -i obsidian
+dpkg -l | grep -i projectlibre
+```
